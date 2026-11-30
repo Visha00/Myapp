@@ -1,0 +1,6 @@
+{
+  "name": "Maison Aurelia",
+  "description": "Bespoke engagement ring atelier with interactive custom ring design, real-time gemstone provenance tracking, and cryptographic blockchain authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
